@@ -1,10 +1,10 @@
 # media_engine.py
 
-CONTROL_NUM = 3 
-FAVORITE_ARTIST = 'MALCOLM MILLER'
+CONTROL_NUM = 1
+FAVORITE_ARTIST = 'IV OF SPADES'
 limit = CONTROL_NUM + len(FAVORITE_ARTIST)
 def monitor(func):
-    """Decorator to log processing status."""
+    """Decorator to log processing status."""   
     def wrapper(*args, **kwargs):
         print("Processing Started")
         result = func(*args, **kwargs)
